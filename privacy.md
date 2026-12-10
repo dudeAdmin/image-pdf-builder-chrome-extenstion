@@ -33,4 +33,4 @@ also let you review or remove site access permissions.
 
 ## Contact
 
-Use the support contact provided on the extension's Chrome Web Store listing.
+pratchaudhari@gmail.com
